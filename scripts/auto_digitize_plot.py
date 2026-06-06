@@ -11,14 +11,7 @@ SUPPORTED_EXTENSIONS = {".png", ".jpg", ".jpeg", ".tif", ".tiff"}
 
 
 def default_engine_script() -> Path:
-    return (
-        Path.home()
-        / ".codex"
-        / "skills"
-        / "scientific-plot-digitizer-auto"
-        / "scripts"
-        / "auto_digitize_plot.py"
-    )
+    return Path(__file__).resolve().parent / "auto_digitize_single.py"
 
 
 def iter_images(input_dir: Path, recursive: bool) -> list[Path]:
