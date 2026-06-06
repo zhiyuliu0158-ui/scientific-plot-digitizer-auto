@@ -1,0 +1,3 @@
+name: scientific-plot-digitizer-auto-batch
+description: 批量处理文件夹中所有科研图表图像，输出可审计数字数据。
+entry_point: scripts/auto_digitize_plot.py

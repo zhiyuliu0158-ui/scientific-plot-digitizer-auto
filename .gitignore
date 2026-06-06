@@ -1,0 +1,10 @@
+digitized-output/
+input/
+input_*/
+chart_plan_*.json
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+.DS_Store
+Thumbs.db
